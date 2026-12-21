@@ -6,7 +6,7 @@
 
 <br/><br/>
 
-<b>Guilin Institute of Information Technology</b> &nbsp;·&nbsp; <b>Guilin, Guangxi, China</b> &nbsp;·&nbsp; <b>Available for Collaboration</b>
+<b>Lokasi Taloy</b> &nbsp;·&nbsp; <b>University of Toronto</b> &nbsp;·&nbsp; <b>Toronto, Ontario, Canada</b>
 
 <br/><br/>
 
@@ -28,8 +28,10 @@
 
 <p>My methodology combines <b>algorithmic rigor</b> with <b>systems-level engineering</b>. Every design decision is justified by empirical measurement: latency budgets, memory bandwidth analysis, and power consumption profiles. I do not optimize on intuition; I optimize on data.</p>
 
-<pre><code>role:           Embedded Vision Engineer
-affiliation:    Guilin Institute of Information Technology
+<pre><code>name:           Lokasi Taloy
+role:           Embedded Vision Engineer
+affiliation:    University of Toronto
+location:       Toronto, Ontario, Canada
 specialization: Real-time computer vision on NVIDIA Jetson platforms
 approach:       Measure. Analyze. Optimize.
 philosophy:     "Performance is not an accident — it is engineered."
@@ -289,11 +291,11 @@ A modular, real-time vision framework for the NVIDIA Jetson TX2 NX. Integrates h
 <div align="center">
 
 <a href="https://github.com/taloy6">
-<img src="https://img.shields.io/badge/GitHub-taloy6-0D1117?style=for-the-badge&logo=github&logoColor=76B900&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/GitHub-Lokasi%20Taloy-0D1117?style=for-the-badge&logo=github&logoColor=76B900&labelColor=0D1117" />
 </a>
 &nbsp;
-<a href="mailto:1565541956@qq.com">
-<img src="https://img.shields.io/badge/Email-1565541956@qq.com-0D1117?style=for-the-badge&logo=maildotru&logoColor=76B900&labelColor=0D1117" />
+<a href="mailto:daniers@tuta.io">
+<img src="https://img.shields.io/badge/Email-daniers@tuta.io-0D1117?style=for-the-badge&logo=maildotru&logoColor=76B900&labelColor=0D1117" />
 </a>
 
 <br/><br/>
@@ -303,6 +305,6 @@ For technical discussions, please open an issue on the relevant repository.
 
 <br/><br/>
 
-<sub>Guilin, Guangxi, China · Guilin Institute of Information Technology</sub>
+<sub>Toronto, Ontario, Canada · University of Toronto</sub>
 
 </div>
