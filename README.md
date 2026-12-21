@@ -1,12 +1,14 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:76B900&height=220&section=header&text=Lokasi%20Taloy&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Embedded%20Vision%20Engineer%20%7C%20University%20of%20Toronto&descAlignY=58&descSize=18&descAlign=50" width="100%" />
+
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=1200&color=76B900&center=true&vCenter=true&random=false&width=900&height=80&lines=Embedded+Vision+Engineer;Real-Time+AI+on+Edge+Devices;CUDA+%7C+OpenCV+%7C+GStreamer;NVIDIA+Jetson+Specialist" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1200&color=76B900&center=true&vCenter=true&random=false&width=800&height=60&lines=CUDA+%7C+OpenCV+%7C+GStreamer+%7C+TensorRT;Real-Time+AI+on+Edge+Devices;NVIDIA+Jetson+Specialist" alt="Typing SVG" />
 </a>
 
-<br/><br/>
+<br/>
 
-<b>Lokasi Taloy</b> &nbsp;·&nbsp; <b>University of Toronto</b> &nbsp;·&nbsp; <b>Toronto, Ontario, Canada</b>
+<b>University of Toronto</b> &nbsp;·&nbsp; <b>Toronto, Ontario, Canada</b> &nbsp;·&nbsp; <b>Open to Collaboration</b>
 
 <br/><br/>
 
@@ -24,9 +26,7 @@
 
 <h2><code>$ cat about_me.yaml</code></h2>
 
-<p>I am an embedded vision engineer specializing in the design and implementation of real-time computer vision systems for resource-constrained platforms. My work centers on extracting maximum performance from heterogeneous compute architectures — specifically the NVIDIA Jetson family of edge AI modules.</p>
-
-<p>My methodology combines <b>algorithmic rigor</b> with <b>systems-level engineering</b>. Every design decision is justified by empirical measurement: latency budgets, memory bandwidth analysis, and power consumption profiles. I do not optimize on intuition; I optimize on data.</p>
+<p>Embedded vision engineer focused on real-time computer vision for resource-constrained platforms — specifically the NVIDIA Jetson family of edge AI modules. Every design decision is justified by empirical measurement: latency budgets, memory bandwidth, power profiles. I optimize on data, not intuition.</p>
 
 <pre><code>name:           Lokasi Taloy
 role:           Embedded Vision Engineer
@@ -43,150 +43,116 @@ research_focus:
 
 ---
 
-<h2><code>$ cat domain_expertise.md</code></h2>
-
-<h3>Hardware Acceleration</h3>
-
-<ul>
-<li>NVIDIA Argus (CSI camera control)</li>
-<li>NVVIDCONV (hardware format conversion)</li>
-<li>NVENC / NVJPG (hardware video encoding)</li>
-<li>CUDA compute capability 6.2+</li>
-<li>TensorRT inference optimization</li>
-</ul>
-
-<h3>Software Systems</h3>
-
-<ul>
-<li>Multi-threaded pipeline design</li>
-<li>Lock-free inter-thread communication</li>
-<li>Zero-copy memory transfer patterns</li>
-<li>RAII-based resource management</li>
-<li>Signal handling and graceful shutdown</li>
-</ul>
-
-<h3>Computer Vision</h3>
-
-<ul>
-<li>Classical operator implementation</li>
-<li>Feature detection and description</li>
-<li>Camera calibration and geometry</li>
-<li>Visual odometry and SLAM</li>
-<li>Object detection and tracking</li>
-</ul>
-
-<h3>System Integration</h3>
-
-<ul>
-<li>GStreamer pipeline construction</li>
-<li>CMake cross-platform builds</li>
-<li>Docker reproducible environments</li>
-<li>Remote diagnostics and monitoring</li>
-<li>Performance profiling (jtop, nsys, perf)</li>
-</ul>
-
----
-
 <h2><code>$ cat tech_stack.json</code></h2>
 
-<h3>Languages</h3>
+<div align="center">
 
-<p>
-<img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=76B900&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=76B900&labelColor=0D1117" />
+<img src="https://skillicons.dev/icons?i=cpp,python,c,bash,cmake,markdown,git,github,docker,vim,vscode,linux&theme=dark&perline=6" />
+
+<br/><br/>
+
 <img src="https://img.shields.io/badge/CUDA_C-0D1117?style=for-the-badge&logo=nvidia&logoColor=76B900&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=76B900&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/CMake-0D1117?style=for-the-badge&logo=cmake&logoColor=76B900&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Markdown-0D1117?style=for-the-badge&logo=markdown&logoColor=76B900&labelColor=0D1117" />
-</p>
-
-<h3>Libraries</h3>
-
-<p>
 <img src="https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv&logoColor=76B900&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/GStreamer-0D1117?style=for-the-badge&logo=gstreamer&logoColor=76B900&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/TensorRT-0D1117?style=for-the-badge&logo=nvidia&logoColor=76B900&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/cuDNN-0D1117?style=for-the-badge&logo=nvidia&logoColor=76B900&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/Eigen-0D1117?style=for-the-badge&logo=eigen&logoColor=76B900&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/STL-0D1117?style=for-the-badge&logo=cplusplus&logoColor=76B900&labelColor=0D1117" />
-</p>
 
-<h3>Platforms</h3>
+<br/><br/>
 
-<p>
 <img src="https://img.shields.io/badge/Jetson_TX2_NX-0D1117?style=for-the-badge&logo=nvidia&logoColor=76B900&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/JetPack_4.6-0D1117?style=for-the-badge&logo=nvidia&logoColor=76B900&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/Ubuntu_18.04-0D1117?style=for-the-badge&logo=ubuntu&logoColor=76B900&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/Linux_Kernel-0D1117?style=for-the-badge&logo=linux&logoColor=76B900&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/ARM64-0D1117?style=for-the-badge&logo=arm&logoColor=76B900&labelColor=0D1117" />
-</p>
 
-<h3>Tooling</h3>
+</div>
 
-<p>
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=76B900&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=76B900&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=76B900&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Vim-0D1117?style=for-the-badge&logo=vim&logoColor=76B900&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/VSCode-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=76B900&labelColor=0D1117" />
-</p>
+---
+
+<h2><code>$ cat domain_expertise.md</code></h2>
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**Hardware Acceleration**
+
+- NVIDIA Argus (CSI camera control)
+- NVVIDCONV (hardware format conversion)
+- NVENC / NVJPG (hardware video encoding)
+- CUDA compute capability 6.2+
+- TensorRT inference optimization
+
+**Software Systems**
+
+- Multi-threaded pipeline design
+- Lock-free inter-thread communication
+- Zero-copy memory transfer patterns
+- RAII-based resource management
+- Signal handling and graceful shutdown
+
+</td>
+<td valign="top" width="50%">
+
+**Computer Vision**
+
+- Classical operator implementation
+- Feature detection and description
+- Camera calibration and geometry
+- Visual odometry and SLAM
+- Object detection and tracking
+
+**System Integration**
+
+- GStreamer pipeline construction
+- CMake cross-platform builds
+- Docker reproducible environments
+- Remote diagnostics and monitoring
+- Performance profiling (jtop, nsys, perf)
+
+</td>
+</tr>
+</table>
 
 ---
 
 <h2><code>$ ls -la ./featured_projects</code></h2>
 
-<div align="center">
+<table>
+<tr>
+<td valign="top" width="42%">
 
 <a href="https://github.com/taloy6/jetson-csi-cuda-vision">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=taloy6&repo=jetson-csi-cuda-vision&theme=dark&bg_color=0D1117&title_color=76B900&icon_color=76B900&text_color=C9D1D9&border_color=30363D" />
 </a>
 
-</div>
+</td>
+<td valign="top" width="58%">
 
-<br/>
-
-<blockquote>
 A modular, real-time vision framework for the NVIDIA Jetson TX2 NX. Integrates hardware-accelerated CSI capture, CUDA-based image processing, and browser-based remote visualization into a production-ready pipeline.
-</blockquote>
 
 <table>
-<tr>
-<th align="left">Metric</th>
-<th align="left">Value</th>
-</tr>
-<tr>
-<td><b>Sustained Frame Rate</b></td>
-<td>60 FPS @ 1280×720</td>
-</tr>
-<tr>
-<td><b>End-to-End Latency</b></td>
-<td>~9 ms</td>
-</tr>
-<tr>
-<td><b>GPU Utilization</b></td>
-<td>~24%</td>
-</tr>
-<tr>
-<td><b>System Power</b></td>
-<td>~5.5 W</td>
-</tr>
-<tr>
-<td><b>Architecture</b></td>
-<td>Three-tier async · Pimpl · Zero-copy</td>
+<tr><td><b>Sustained Frame Rate</b></td><td>60 FPS @ 1280×720</td></tr>
+<tr><td><b>End-to-End Latency</b></td><td>~9 ms</td></tr>
+<tr><td><b>GPU Utilization</b></td><td>~24%</td></tr>
+<tr><td><b>System Power</b></td><td>~5.5 W</td></tr>
+<tr><td><b>Architecture</b></td><td>Three-tier async · Pimpl · Zero-copy</td></tr>
+</table>
+
+</td>
 </tr>
 </table>
 
-<h3>Architecture Highlights</h3>
+**Architecture Highlights**
 
-<ul>
-<li>Three-tier asynchronous pipeline: acquisition / processing / transmission</li>
-<li>Zero-copy frame transfer via <code>cv::Mat</code> reference counting</li>
-<li>Native GRAY8 pipeline output (4× data reduction)</li>
-<li>Pimpl idiom for compile-time encapsulation</li>
-<li>RAII-based resource management with graceful shutdown</li>
-</ul>
+- Three-tier asynchronous pipeline: acquisition / processing / transmission
+- Zero-copy frame transfer via `cv::Mat` reference counting
+- Native GRAY8 pipeline output (4× data reduction)
+- Pimpl idiom for compile-time encapsulation
+- RAII-based resource management with graceful shutdown
 
-<p>The repository documents a complete optimization history — from a 33 FPS baseline to a sensor-limited 60 FPS — with reproducible benchmarks and architectural rationale.</p>
+The repository documents a complete optimization history — from a 33 FPS baseline to a sensor-limited 60 FPS — with reproducible benchmarks and architectural rationale.
 
 ---
 
@@ -194,23 +160,22 @@ A modular, real-time vision framework for the NVIDIA Jetson TX2 NX. Integrates h
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=taloy6&show_icons=true&theme=dark&bg_color=0D1117&title_color=76B900&icon_color=76B900&text_color=C9D1D9&border_color=30363D&include_all_commits=true&count_private=true&hide=contribs&custom_title=Lokasi%20Taloy%27s%20GitHub%20Stats" />
-&nbsp;
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taloy6&layout=compact&theme=dark&bg_color=0D1117&title_color=76B900&text_color=C9D1D9&border_color=30363D&langs_count=6" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img width="80%" src="https://streak-stats.demolab.com/?user=taloy6&theme=dark&background=0D1117&ring=76B900&fire=76B900&currStreakLabel=76B900&currStreakNum=C9D1D9&sideLabels=C9D1D9&sideNums=C9D1D9&dates=C9D1D9&border=30363D" />
-
-</div>
+<table>
+<tr>
+<td align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=taloy6&show_icons=true&theme=dark&bg_color=0D1117&title_color=76B900&icon_color=76B900&text_color=C9D1D9&border_color=30363D&include_all_commits=true&count_private=true&hide=contribs&custom_title=Lokasi%20Taloy%27s%20GitHub%20Stats" height="170" />
+</td>
+<td align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=taloy6&layout=compact&theme=dark&bg_color=0D1117&title_color=76B900&text_color=C9D1D9&border_color=30363D&langs_count=6" height="170" />
+</td>
+</tr>
+</table>
 
 <br/>
 
-<div align="center">
+<img width="75%" src="https://streak-stats.demolab.com/?user=taloy6&theme=dark&background=0D1117&ring=76B900&fire=76B900&currStreakLabel=76B900&currStreakNum=C9D1D9&sideLabels=C9D1D9&sideNums=C9D1D9&dates=C9D1D9&border=30363D" />
+
+<br/><br/>
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=taloy6&theme=react-dark&bg_color=0D1117&color=76B900&line=76B900&point=C9D1D9&area=true&hide_border=true&custom_title=Contribution+Activity" />
 
@@ -230,61 +195,72 @@ A modular, real-time vision framework for the NVIDIA Jetson TX2 NX. Integrates h
 
 <h2><code>$ cat active_research.log</code></h2>
 
-<h3>In Progress</h3>
+<table>
+<tr>
+<td valign="top" width="50%">
 
-<ul>
-<li>TensorRT-accelerated object detection on Jetson edge modules</li>
-<li>Zero-copy GPU memory transfer for vision pipelines</li>
-<li>Multi-camera synchronization on a single SoC</li>
-</ul>
+**In Progress**
 
-<h3>Under Study</h3>
+- TensorRT-accelerated object detection on Jetson edge modules
+- Zero-copy GPU memory transfer for vision pipelines
+- Multi-camera synchronization on a single SoC
 
-<ul>
-<li>Visual SLAM for mobile robot navigation</li>
-<li>Event-based camera processing</li>
-<li>Real-time 3D reconstruction on embedded GPUs</li>
-</ul>
+</td>
+<td valign="top" width="50%">
+
+**Under Study**
+
+- Visual SLAM for mobile robot navigation
+- Event-based camera processing
+- Real-time 3D reconstruction on embedded GPUs
+
+</td>
+</tr>
+</table>
 
 ---
 
 <h2><code>$ cat engineering_principles.md</code></h2>
 
-<h3>Performance</h3>
+<details>
+<summary><b>Performance</b></summary>
 
-<ul>
-<li>Measure before optimizing</li>
-<li>Profile every pipeline stage</li>
-<li>Eliminate redundant memory copies</li>
-<li>Prefer asynchronous over synchronous</li>
-</ul>
+- Measure before optimizing
+- Profile every pipeline stage
+- Eliminate redundant memory copies
+- Prefer asynchronous over synchronous
 
-<h3>Reliability</h3>
+</details>
 
-<ul>
-<li>Fail gracefully, never crash</li>
-<li>Release resources deterministically</li>
-<li>Handle signals properly</li>
-<li>Log everything</li>
-</ul>
+<details>
+<summary><b>Reliability</b></summary>
 
-<h3>Maintainability</h3>
+- Fail gracefully, never crash
+- Release resources deterministically
+- Handle signals properly
+- Log everything
 
-<ul>
-<li>Separate interface from implementation</li>
-<li>Document design decisions, not just code</li>
-<li>Keep modules independently replaceable</li>
-<li>Automate reproducible builds</li>
-</ul>
+</details>
 
-<h3>Correctness</h3>
+<details>
+<summary><b>Maintainability</b></summary>
 
-<ul>
-<li>Verify assumptions with experiments</li>
-<li>Test on real hardware, not just simulators</li>
-<li>Quantify uncertainty in measurements</li>
-<li>Prefer simplicity over cleverness</li>
-</ul>
+- Separate interface from implementation
+- Document design decisions, not just code
+- Keep modules independently replaceable
+- Automate reproducible builds
+
+</details>
+
+<details>
+<summary><b>Correctness</b></summary>
+
+- Verify assumptions with experiments
+- Test on real hardware, not just simulators
+- Quantify uncertainty in measurements
+- Prefer simplicity over cleverness
+
+</details>
 
 ---
 
