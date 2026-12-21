@@ -194,7 +194,7 @@ A modular, real-time vision framework for the NVIDIA Jetson TX2 NX. Integrates h
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=taloy6&show_icons=true&theme=dark&bg_color=0D1117&title_color=76B900&icon_color=76B900&text_color=C9D1D9&border_color=30363D&include_all_commits=true&count_private=true&hide=contribs" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=taloy6&show_icons=true&theme=dark&bg_color=0D1117&title_color=76B900&icon_color=76B900&text_color=C9D1D9&border_color=30363D&include_all_commits=true&count_private=true&hide=contribs&custom_title=Lokasi%20Taloy%27s%20GitHub%20Stats" />
 &nbsp;
 <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taloy6&layout=compact&theme=dark&bg_color=0D1117&title_color=76B900&text_color=C9D1D9&border_color=30363D&langs_count=6" />
 
